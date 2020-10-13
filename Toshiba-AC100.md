@@ -1,7 +1,7 @@
 # Toshiba AC100
 
 
-[![Toshiba AC100 (Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Toshiba-AC100.jpg/320px-Toshiba-AC100.jpg)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Toshiba-AC100.jpg/Toshiba-AC100.jpg)
+[![Toshiba AC100 (Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Toshiba-AC100.jpg/320px-Toshiba-AC100.jpg)](https://upload.wikimedia.org/wikipedia/commons/f/fc/Toshiba-AC100.jpg)
 
 * Laptop
 * Nvidia Tegra2
