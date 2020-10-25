@@ -7,7 +7,7 @@ Old style laptop (huge, lid hinge somewhere in the middle). Some Kyocera stuff i
 * CPU: Intel 80286-10 (probably 10MHz)
 * RAM: Probably, yes.
 * Floppy disk drive: 1.44MB 3.5", Matsushita JU-257A031P
-* Hard disk drive: MFM, Kyocera KC-30A (3.5", 40mm height), on a daughterboard 
+* Hard disk drive: 33MB RLL, Kyocera KC-30A (3.5", 40mm height, ST412), connected through a daughterboard 
 * Plasma screen
 
 ## Initial state of the machine:
